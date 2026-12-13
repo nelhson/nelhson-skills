@@ -5,6 +5,8 @@ description: Expert guidance on setting up and using Retrofit for type-safe HTTP
 
 # Android Networking with Retrofit
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 When implementing network layers using **Retrofit**, follow these modern Android best practices (2025).

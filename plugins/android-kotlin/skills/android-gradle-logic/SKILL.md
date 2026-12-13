@@ -5,6 +5,8 @@ description: Expert guidance on setting up scalable Gradle build logic using Con
 
 # Android Gradle Build Logic & Convention Plugins
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill helps you configure a scalable, maintainable build system for Android apps using **Gradle Convention Plugins** and **Version Catalogs**, following the "Now in Android" (NiA) architecture.
 
 ## Goal

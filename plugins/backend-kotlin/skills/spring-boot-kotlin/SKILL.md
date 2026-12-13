@@ -5,6 +5,8 @@ description: Kotlin-idiomatic Spring Boot - constructor injection, compiler plug
 
 # Spring Boot + Kotlin Expert Skill
 
+*Big level of backend-kotlin: the short router (`hooks/backend-short.sh`, added to every message in a Ktor or Spring Boot project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill provides authoritative rules for writing idiomatic, production-quality Spring Boot applications in Kotlin — avoiding Java-style patterns that fight the language.
 
 ## Responsibilities

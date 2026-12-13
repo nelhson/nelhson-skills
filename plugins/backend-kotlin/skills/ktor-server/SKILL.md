@@ -5,6 +5,8 @@ description: Best practices for building Ktor server applications in Kotlin - ro
 
 # Ktor Server Expert Skill
 
+*Big level of backend-kotlin: the short router (`hooks/backend-short.sh`, added to every message in a Ktor or Spring Boot project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill provides authoritative rules and patterns for building production-quality Ktor server applications in Kotlin.
 
 ## Responsibilities

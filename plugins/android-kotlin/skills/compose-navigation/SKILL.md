@@ -5,6 +5,8 @@ description: Implement navigation with Navigation Compose 2.x (NavHost/NavContro
 
 # Compose Navigation
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Overview
 
 Implement type-safe navigation in Jetpack Compose applications using the Navigation Compose library. This skill covers NavHost setup, argument passing, deep links, nested graphs, adaptive navigation, and testing.

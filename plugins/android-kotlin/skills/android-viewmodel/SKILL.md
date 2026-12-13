@@ -5,6 +5,8 @@ description: Best practices for implementing Android ViewModels, focused on Stat
 
 # Android ViewModel & State Management
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 Use `ViewModel` to hold state and business logic. It must outlive configuration changes.

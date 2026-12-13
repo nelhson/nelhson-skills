@@ -5,6 +5,8 @@ description: Expert guidance on setting up and maintaining a modern Android appl
 
 # Android Modern Architecture & Modularization
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 When designing or refactoring an Android application, adhere to the **Guide to App Architecture** and **Clean Architecture** principles.

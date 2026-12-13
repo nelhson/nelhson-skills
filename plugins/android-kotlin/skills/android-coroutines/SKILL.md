@@ -5,6 +5,8 @@ description: Authoritative rules and patterns for production-quality Kotlin Coro
 
 # Android Coroutines Expert Skill
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill provides authoritative rules and patterns for writing production-quality Kotlin Coroutines code on Android. It enforces structured concurrency, lifecycle safety, and modern best practices (2025 standards).
 
 ## Responsibilities

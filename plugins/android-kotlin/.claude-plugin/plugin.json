@@ -1,5 +1,6 @@
 {
   "name": "android-kotlin",
+  "version": "1.2.0",
   "description": "Android development skills for Kotlin: Jetpack Compose, ViewModel state, coroutines, architecture, testing, data layer, Gradle build logic.",
   "author": {
     "name": "Boris Veriga",

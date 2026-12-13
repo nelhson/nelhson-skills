@@ -1,0 +1,2 @@
+# Hook scripts run under bash: keep them LF on every checkout (core.autocrlf would make them CRLF).
+*.sh text eol=lf

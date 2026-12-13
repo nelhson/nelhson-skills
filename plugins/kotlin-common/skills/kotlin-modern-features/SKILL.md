@@ -5,6 +5,8 @@ description: Advisory catalog of modern Kotlin 2.x language features (context pa
 
 # Modern Kotlin Language Features (2.x era, current through 2.4.0)
 
+*Big level of kotlin-common: the short router (`hooks/language-short.md`, added to every message in a Kotlin Gradle project) sends requests here. Keep it in step with this skill's description.*
+
 Advisory "note" skill: when code being written or reviewed matches a **trigger** below, suggest (or apply, if refactoring was requested) the corresponding language feature — provided the project's Kotlin version supports it. This is language-level and framework-agnostic: it applies to Android, backend, and multiplatform code alike.
 
 ## Protocol

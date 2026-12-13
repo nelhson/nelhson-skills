@@ -5,6 +5,8 @@ description: Guidance on implementing the Data Layer using Repository pattern, R
 
 # Android Data Layer & Offline-First
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 The Data Layer coordinates data from multiple sources.

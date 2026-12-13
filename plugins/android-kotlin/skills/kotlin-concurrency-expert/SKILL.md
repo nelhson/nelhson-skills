@@ -5,6 +5,8 @@ description: Kotlin Coroutines review and remediation for Android. Use when aske
 
 # Kotlin Concurrency Expert
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Overview
 
 Review and fix Kotlin Coroutines issues in Android codebases by applying structured concurrency, lifecycle safety, proper scoping, and modern best practices with minimal behavior changes.

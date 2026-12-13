@@ -5,6 +5,8 @@ description: Server-side Kotlin coroutine patterns shared by Ktor and Spring - d
 
 # Kotlin Backend Coroutines Expert Skill
 
+*Big level of backend-kotlin: the short router (`hooks/backend-short.sh`, added to every message in a Ktor or Spring Boot project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill provides authoritative rules for using Kotlin Coroutines on the server (Ktor, Spring WebFlux/MVC, plain JVM services). It complements framework-specific skills with the shared concurrency layer.
 
 ## Responsibilities

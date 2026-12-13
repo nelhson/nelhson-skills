@@ -1,0 +1,16 @@
+{
+  "description": "Adds the backend-kotlin router to every message in a Ktor or Spring Boot project; the three skills are the big level.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 10,
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/backend-short.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

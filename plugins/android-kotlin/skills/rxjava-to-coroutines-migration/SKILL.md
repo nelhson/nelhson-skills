@@ -5,6 +5,8 @@ description: Guide and execute the migration of asynchronous code from RxJava to
 
 # RxJava to Kotlin Coroutines Migration Skill
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 A specialized skill designed to safely and idiomatically refactor Android or Kotlin codebases from RxJava to Kotlin Coroutines and Flow.
 
 ## Migration Mapping Guide

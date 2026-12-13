@@ -1,5 +1,6 @@
 {
   "name": "backend-kotlin",
+  "version": "1.2.0",
   "description": "Kotlin server-side skills: Ktor services, Spring Boot in Kotlin, and server coroutine patterns.",
   "author": {
     "name": "Boris Veriga",

@@ -5,6 +5,8 @@ description: Expert guidance on using Coil for image loading in Jetpack Compose.
 
 # Coil for Jetpack Compose
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 When implementing image loading in Jetpack Compose, use **Coil 3** (Coroutines Image Loader). It is the recommended library for Compose due to its efficiency, seamless integration, and multiplatform support.

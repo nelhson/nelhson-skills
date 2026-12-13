@@ -5,6 +5,8 @@ description: Best practices for authoring Jetpack Compose components - state hoi
 
 # Jetpack Compose Best Practices
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 Follow these guidelines to create performant, reusable, and testable Composables.

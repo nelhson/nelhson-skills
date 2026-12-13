@@ -5,6 +5,8 @@ description: Expert checklist and prompts for auditing and fixing Android access
 
 # Android Accessibility Checklist
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Instructions
 
 Analyze the provided component or screen for the following accessibility aspects.

@@ -1,0 +1,16 @@
+{
+  "description": "Adds the kotlin-common language router to every message in a Kotlin Gradle project; kotlin-modern-features is the big level.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 10,
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/language-short.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

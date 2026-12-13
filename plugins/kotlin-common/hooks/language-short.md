@@ -1,0 +1,1 @@
+Kotlin language: use only features stable in the project's Kotlin version, never experimental ones. Writing, reviewing or refactoring Kotlin -> load kotlin-common:kotlin-modern-features to spot simpler 2.x idioms (hint in reviews, rewrite only on request).

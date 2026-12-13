@@ -1,0 +1,16 @@
+{
+  "description": "Adds the android-kotlin topic router to every message in an Android project; the topic skills are the big level.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 10,
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/topics-short.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

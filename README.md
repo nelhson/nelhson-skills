@@ -63,6 +63,17 @@ nelhson-skills/
 
 ### android-kotlin
 
+**Small and big levels.** The skills below are the big level, loaded on demand. The small level is
+a topic router (`plugins/android-kotlin/hooks/topics-short.md`, ~400 chars) that a
+`UserPromptSubmit` hook adds to every message **in an Android project only** (Gradle settings +
+`*/src/main/AndroidManifest.xml`; elsewhere `topics-short.sh` prints nothing). It maps the common
+topics to skills; the rare ones (`android-architecture`, `android-retrofit`, `coil-compose`,
+`android-emulator-skill`, `rxjava-to-coroutines-migration`, `kotlin-concurrency-expert`,
+`gradle-build-performance`) are still picked by their descriptions. Each skill has a note under its
+title pointing back to the router — when you add, rename or re-scope a skill, update the router
+line too, and the copy in `~/.claude/CLAUDE.md`. The plugin now has an explicit `version`
+: bump it on every change, or `/plugin update` will not see uncommitted edits.
+
 | Skill | Purpose |
 |---|---|
 | `android-accessibility` | Auditing/fixing accessibility, especially in Compose |
@@ -86,6 +97,17 @@ nelhson-skills/
 
 ### backend-kotlin
 
+**Small and big levels.** The skills below are the big level. The small level is a router that a
+`UserPromptSubmit` hook adds to every message **in a Kotlin server project only**:
+`plugins/backend-kotlin/hooks/backend-short.sh` looks in the Gradle build files and the version
+catalog for a Ktor server (`ktor-server`, `io.ktor.server`, `io.ktor.plugin`,
+`ktorLibs.server.*`, `ktorLibs.plugins.ktor`) or Spring Boot (`org.springframework.boot`) and
+prints only the matching lines (`backend-head.md` + `backend-ktor.md` and/or
+`backend-spring.md` + `backend-tail.md`, ~300 chars). A Ktor *client* alone, as in an Android
+app, does not match. Each skill has a note under its title pointing back to the router; keep the
+router lines and the copy in `~/.claude/CLAUDE.md` in step with the skills. The plugin has an
+explicit `version` — bump it on every change.
+
 | Skill | Purpose |
 |---|---|
 | `ktor-server` | Ktor routing organization, plugins, Koin DI, config, testApplication |
@@ -93,6 +115,14 @@ nelhson-skills/
 | `kotlin-backend-coroutines` | Server coroutine patterns: dispatchers, fan-out, Flow streaming, timeouts, cancellation |
 
 ### kotlin-common
+
+**Small and big levels.** `kotlin-modern-features` is the big level. The small level is a router
+(`plugins/kotlin-common/hooks/language-short.md`, ~260 chars: stable features only, load the
+catalog when writing / reviewing Kotlin) that a `UserPromptSubmit` hook adds to every message in a
+**Kotlin Gradle project** — `language-short.sh` looks for `kotlin` in the build files, version
+catalog or `gradle.properties` and prints nothing elsewhere. The skill has a note under its title
+pointing back; keep the router and the copy in `~/.claude/CLAUDE.md` in step with it. Explicit
+`version` (1.1.0) — bump it on every change.
 
 | Skill | Purpose |
 |---|---|
@@ -197,3 +227,9 @@ No `version` fields are set anywhere — **every git commit is a new version** (
 - Validate any change with `claude plugin validate .` before committing.
 - Periodically (e.g. monthly) run `/plugin marketplace update nelhson-skills` and confirm the `android-official` referenced paths still resolve — Google's automation re-organizes that repo and path-based references fail silently. `kmp-community` is sha-pinned; review its upstream diff before bumping.
 - The original personal copies of the android skills lived in `C:\Users\boris\.claude\skills\`; once the plugin versions are confirmed working, delete the migrated ones there to avoid duplicate skill listings (only `owasp-security` intentionally remains personal).
+
+## Managing these skills
+
+Status, checks, hook tests and updates for this repo and the two local skill folders live in
+`E:\projects\pet\mobile-apps\claude-skills-generic` — `bash tools/skills.sh all`, then
+`bash tools/skills.sh update` (see its README, "Manage your skills").

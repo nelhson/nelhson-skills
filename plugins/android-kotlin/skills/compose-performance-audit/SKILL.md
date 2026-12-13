@@ -5,6 +5,8 @@ description: Audit and improve Jetpack Compose runtime performance from code rev
 
 # Compose Performance Audit
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## Overview
 
 Audit Jetpack Compose view performance end-to-end, from instrumentation and baselining to root-cause analysis and concrete remediation steps.

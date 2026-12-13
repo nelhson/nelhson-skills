@@ -5,6 +5,8 @@ description: Debug and optimize Android/Gradle build performance. Use when build
 
 # Gradle Build Performance
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 ## When to Use
 
 - Build times are slow (clean or incremental)

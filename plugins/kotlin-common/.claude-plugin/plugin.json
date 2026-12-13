@@ -1,5 +1,6 @@
 {
   "name": "kotlin-common",
+  "version": "1.2.0",
   "description": "Technology-agnostic Kotlin language skills: modern language features, idioms, and modernization hints.",
   "author": {
     "name": "Boris Veriga",

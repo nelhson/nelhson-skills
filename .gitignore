@@ -12,3 +12,6 @@ Thumbs.db
 
 # Claude Code local state
 .claude/settings.local.json
+
+# Python bytecode (android-emulator-skill scripts)
+__pycache__/

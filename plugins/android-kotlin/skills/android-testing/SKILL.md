@@ -5,6 +5,8 @@ description: Android test strategy and patterns — Unit, Hilt integration, Comp
 
 # Android Testing Strategies
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 This skill provides expert guidance on testing modern Android applications, inspired by "Now in Android". It covers **Unit Tests**, **Hilt Integration Tests**, **Compose UI Tests**, **Flow assertions with Turbine**, and **Screenshot Testing**.
 
 > Scope: this skill owns test *strategy and patterns*. For installing test libraries and setting up test infrastructure/harnesses, use the external `android-official:testing-setup` skill.

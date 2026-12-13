@@ -5,6 +5,8 @@ description: Production-ready scripts for Android app testing, building, and aut
 
 # Android Emulator Skill
 
+*Big level of android-kotlin: the short topic router (`hooks/topics-short.md`, added to every message in an Android project) sends requests here. Keep its topic -> skill list in step with this skill's description.*
+
 Build, test, and automate Android applications using accessibility-driven navigation and structured data instead of pixel coordinates.
 
 ## Quick Start
